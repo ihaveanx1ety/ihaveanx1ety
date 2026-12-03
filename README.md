@@ -17,7 +17,7 @@
 - 🎓 Studying Computer Science at **Troy University**
 - 🌱 Currently focused on **Data Structures, Machine Learning, Homelab**
 - 💡 Interested in **Backend systems and exploring the world of using data solve problems**
-- 📫 Reach me at **sidhisuhithreddy0@gmail.com**
+- 📫 Reach me at **suhithreddysidhi24@gmail.com**
 - ⚡ Fun fact: **I Lift, Run, Box and an active brother of ΠΚΦ**
 
 <br>
